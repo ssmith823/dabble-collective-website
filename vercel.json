@@ -8,6 +8,14 @@
   ],
   "routes": [
     {
+      "src": "^/$",
+      "has": [
+        { "type": "host", "value": "dabbleloft.com" }
+      ],
+      "status": 308,
+      "headers": { "Location": "https://dabble.team/" }
+    },
+    {
       "src": "/bittersweet",
       "dest": "/bittersweet"
     },
